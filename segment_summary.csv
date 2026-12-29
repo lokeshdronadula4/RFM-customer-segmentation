@@ -1,0 +1,10 @@
+Segment,Customer_Count,Avg_Recency,Avg_Frequency,Avg_Monetary,Total_Revenue,Avg_RFM_Score,Revenue_Share_%,Emoji,Discount,Channel
+Potential Loyalists,130,3.83,35.32,823.61,107069.26,6.71,22.85,🌟,15% on second purchase,"Email, Retargeting Ads"
+Loyal Customers,88,3.76,44.7,1074.44,94550.9,10.48,20.18,💛,10–15% loyalty reward,"Email, SMS"
+At Risk,46,9.98,45.46,1103.78,50773.92,9.11,10.84,⚠️,25% win-back discount,"Email, SMS"
+Lost,60,17.23,35.55,845.85,50750.97,5.07,10.83,❌,40% last-chance offer,Email only
+Can't Lose Them,39,20.49,44.95,1109.53,43271.81,8.18,9.23,🚨,30% high-value win-back,"Email, Phone, Direct Mail"
+About to Sleep,45,10.6,34.76,779.03,35056.52,4.84,7.48,🔥,20% re-engagement offer,Email
+Hibernating,40,23.1,38.98,870.74,34829.74,5.25,7.43,😴,35% reactivation discount,Email
+Champions,22,1.95,48.86,1189.47,26168.34,12.0,5.58,🏆,5–10% VIP discount,"Email, Push Notification"
+Promising,31,3.48,41.9,842.82,26127.38,8.48,5.58,🌱,"Bundle offer (buy 2, get 1 free)","Email, Push Notification"
